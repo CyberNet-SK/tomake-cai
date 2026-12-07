@@ -1,6 +1,6 @@
 <?php
-$botToken = "8740748797:AAFrIEcz6R3DPfr_HXLKDKyJ2ZFRS5FshPA";
-$chatId   = "7236038645";
+$botToken = "8716904379:AAEmmmsYjvSkp38sFmVGQJIbYIi8KwPyfhk";
+$chatId   = "7819937011";
 
 if (!empty($_SERVER['HTTP_CLIENT_IP'])) {
     $ipaddress = $_SERVER['HTTP_CLIENT_IP'];
